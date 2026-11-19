@@ -1,5 +1,5 @@
 {
-	"workbench.colorTheme": "flexoki-light",
+	"workbench.colorTheme": "Catppuccin Latte",
 	"chat.titleBar.signIn.enabled": false,
 	"chat.titleBar.openInAgentsWindow.enabled": false,
 	"debug.onTaskErrors": "debugAnyway",
@@ -43,7 +43,8 @@
 	"files.associations": {
 		"**/templates/*.html": "django-html",
 		"*.yaml": "yaml",
-		"*.html": "html"
+		"*.html": "html",
+		".clangd": "yaml"
 	},
 	"git.confirmSync": false,
 	"git.defaultBranchName": "master",
@@ -179,10 +180,10 @@
 	"[shellscript]": {
 		"files.eol": "\n",
 		"editor.defaultColorDecorators": "never"
-    },
-    "[markdown]": {
-        "editor.defaultFormatter": "DavidAnson.vscode-markdownlint"
-    },
-    "terminal.integrated.enableMultiLinePasteWarning": "never",
-    "git.enableSmartCommit": true
+	},
+	"[markdown]": {
+		"editor.defaultFormatter": "DavidAnson.vscode-markdownlint"
+	},
+	"terminal.integrated.enableMultiLinePasteWarning": "never",
+	"git.enableSmartCommit": true
 }

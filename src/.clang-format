@@ -2,7 +2,7 @@ BasedOnStyle: LLVM
 
 IndentWidth: 4
 TabWidth: 4
-UseTab: false
+UseTab: Never
 
 BreakBeforeBraces: Custom
 BraceWrapping:
@@ -16,8 +16,8 @@ ColumnLimit: 80
 
 SpaceBeforeParens: ControlStatements
 
-AllowShortFunctionsOnASingleLine: false
-AllowShortBlocksOnASingleLine: false
+AllowShortFunctionsOnASingleLine: InlineOnly
+AllowShortBlocksOnASingleLine: Never
 AllowShortIfStatementsOnASingleLine: AllIfsAndElse
 AllowShortCaseLabelsOnASingleLine: true
 
@@ -27,6 +27,6 @@ KeepEmptyLinesAtEOF: false
 
 ContinuationIndentWidth: 4
 BinPackArguments: false
-BinPackParameters: false
 AlignAfterOpenBracket: Align
 IndentCaseLabels: true
+
