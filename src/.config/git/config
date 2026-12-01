@@ -65,6 +65,7 @@
     rv = revert
     s = status
     sh = show
+    sw = switch
     t = tag
 
 [push]
