@@ -31,6 +31,7 @@ alias z='zeditor'
 alias update-grub='sudo grub-mkconfig -o /boot/grub/grub.cfg'
 alias sha256sum-dir='rm SHA256SUM && find -type f -exec sha256sum {} \; | sort > SHA256SUM'
 alias sha256sum-dir-check='sha256sum -c SHA256SUM | grep -v " OK"'
+alias sync-musics='adbsync --del --show-progress push ~/Music/ /sdcard/Music'
 
 # Added by Antigravity CLI installer
 export PATH="/home/jv/.local/bin:$PATH"
