@@ -42,5 +42,11 @@ alias sha256sum-dir='rm SHA256SUM && find -type f -exec sha256sum {} \; | sort >
 alias sha256sum-dir-check='sha256sum -c SHA256SUM | grep -v " OK"'
 alias sync-musics='adbsync --del --show-progress push ~/Music/ /sdcard/Music'
 
+borg() {
+    sudo BORG_REPO='/mnt/backup/borg' \
+        BORG_PASSCOMMAND='cat /root/borg-backup-password.txt' \
+        /usr/bin/borg "$@"
+}
+
 # Added by Antigravity CLI installer
 export PATH="/home/jv/.local/bin:$PATH"

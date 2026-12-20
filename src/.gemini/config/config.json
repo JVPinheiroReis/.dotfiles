@@ -1,0 +1,96 @@
+{
+  "plugins": {
+    "gcalendar": {
+      "installProvenance": {
+        "installedAt": "2026-12-13T18:31:47.788980907Z"
+      },
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/gcalendar",
+        "marketplace": "antigravity-plugins-official",
+        "version": "0.0.10"
+      }
+    },
+    "gdocs": {
+      "installProvenance": {
+        "installedAt": "2026-12-13T18:31:15.326482032Z"
+      },
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/gdocs",
+        "marketplace": "antigravity-plugins-official",
+        "version": "0.0.11"
+      }
+    },
+    "gdrive": {
+      "installProvenance": {
+        "installedAt": "2026-12-13T18:30:41.298950464Z"
+      },
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/gdrive",
+        "marketplace": "antigravity-plugins-official",
+        "version": "0.0.13"
+      }
+    },
+    "gmail": {
+      "installProvenance": {
+        "installedAt": "2026-12-13T18:31:18.092323213Z"
+      },
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/gmail",
+        "marketplace": "antigravity-plugins-official",
+        "version": "0.0.10"
+      }
+    },
+    "gsheets": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/gsheets",
+        "marketplace": "antigravity-plugins-official",
+        "version": "0.0.10"
+      }
+    },
+    "gslides": {
+      "installProvenance": {
+        "installedAt": "2026-12-13T18:31:45.842061349Z"
+      },
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/gslides",
+        "marketplace": "antigravity-plugins-official",
+        "version": "0.0.10"
+      }
+    }
+  },
+  "sidecars": {
+    "swarm/swarm_board": {
+      "projectId": "bcb8e368-e078-4fcb-a1f3-916d8bb2b2da",
+      "resolvedPermissions": {},
+      "schemaVersion": 1
+    }
+  },
+  "userSettings": {
+    "autoExecutionPolicy": "CASCADE_COMMANDS_AUTO_EXECUTION_EAGER",
+    "contrast": "CONTRAST_LEVEL_DEFAULT",
+    "customThemeSeedsDark": {},
+    "enableTerminalSandbox": false,
+    "fontSize": 16,
+    "globalPermissionGrants": {
+      "allow": [
+        "read_url(pypi.org)",
+        "command(which)",
+        "command(.venv/bin/pytest)",
+        "command(/home/jv/.gemini/config/plugins/gsheets/skills/gsheets/scripts/gsheets --version)",
+        "command(gsheets --help)",
+        "command(gsheets mutate format)",
+        "command(gsheets mutate borders)",
+        "command(gsheets mutate raw-batch)",
+        "command(gsheets mutate create)",
+        "command(gsheets readonly)",
+        "command(gsheets mutate batch)"
+      ]
+    },
+    "nonWorkspaceFileAccessPolicy": "AGENT_SETTING_POLICY_ALLOW",
+    "permissionGrantsV2Migrated": true,
+    "permissionPreset": "AGENT_PERMISSION_PRESET_TURBO",
+    "remoteControlHostname": "omarchy-plasma-pulsar",
+    "sandboxEnabledAtV2Migration": true,
+    "themeMode": "THEME_MODE_INHERIT"
+  }
+}
