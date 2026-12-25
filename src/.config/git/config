@@ -18,7 +18,7 @@
     diffFilter = delta --color-only
 
 [delta]
-    features = side-by-side line-numbers navigate dark decorations
+    features = line-numbers navigate dark decorations
     syntax-theme = Dracula
     plus-style = syntax "#003800"
     minus-style = syntax "#3f0001"

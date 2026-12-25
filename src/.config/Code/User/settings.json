@@ -1,5 +1,5 @@
 {
-	"workbench.colorTheme": "Catppuccin Latte",
+	"workbench.colorTheme": "Nord",
 	"chat.titleBar.signIn.enabled": false,
 	"chat.titleBar.openInAgentsWindow.enabled": false,
 	"debug.onTaskErrors": "debugAnyway",
