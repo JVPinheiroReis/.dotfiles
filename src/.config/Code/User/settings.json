@@ -1,5 +1,5 @@
 {
-	"workbench.colorTheme": "Omarchy",
+	"workbench.colorTheme": "Catppuccin Latte",
 	"chat.titleBar.signIn.enabled": false,
 	"chat.titleBar.openInAgentsWindow.enabled": false,
 	"debug.onTaskErrors": "debugAnyway",
@@ -44,7 +44,8 @@
 		"**/templates/*.html": "django-html",
 		"*.yaml": "yaml",
 		"*.html": "html",
-		".clangd": "yaml"
+		".clangd": "yaml",
+		"*.toml": "toml"
 	},
 	"git.confirmSync": false,
 	"git.defaultBranchName": "master",
@@ -57,6 +58,7 @@
 		"https://developer.microsoft.com/json-schemas/": true,
 		"https://json-schema.org/": true,
 		"https://json.schemastore.org/": true,
+		"https://raw.githubusercontent.com/catppuccin/vscode/": true,
 		"https://raw.githubusercontent.com/devcontainers/spec/": true,
 		"https://raw.githubusercontent.com/microsoft/vscode/": true,
 		"https://schemastore.azurewebsites.net/": true,
@@ -95,6 +97,8 @@
 	"shfmt.executableArgs": ["--indent", "4"],
 	"terminal.integrated.defaultProfile.linux": "bash",
 	"terminal.integrated.showExitAlert": false,
+	"terminal.integrated.enableMultiLinePasteWarning": "never",
+	"terminal.integrated.fontSize": 14,
 	"window.autoDetectColorScheme": true,
 	"window.confirmSaveUntitledWorkspace": false,
 	"window.menuBarVisibility": "compact",
@@ -190,6 +194,9 @@
 	"[markdown]": {
 		"editor.defaultFormatter": "biomejs.biome"
 	},
-	"terminal.integrated.enableMultiLinePasteWarning": "never",
-	"git.enableSmartCommit": true
+	"git.enableSmartCommit": true,
+	"[plaintext]": {
+		"editor.unicodeHighlight.ambiguousCharacters": false,
+		"editor.unicodeHighlight.invisibleCharacters": false
+	}
 }
