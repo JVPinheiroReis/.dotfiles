@@ -32,3 +32,5 @@ hl.unbind("SUPER + SHIFT + M")
 o.bind("SUPER + SHIFT + M", "Music", {
     launch = "gtk-launch Cliamp ~/Music"
 })
+
+o.rebind("SUPER + RETURN", "Terminal", "omarchy-launch-terminal --app-id=org.omarchy.terminal")
