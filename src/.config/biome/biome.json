@@ -1,5 +1,17 @@
 {
 	"$schema": "https://biomejs.dev/schemas/2.6.12/schema.json",
+	"files": {
+		"includes": [
+			"**",
+			"!!**/.venv",
+			"!!**/.aws-sam",
+			"!!**/node_modules",
+			"!!**/.git",
+			"!!**/.pytest_cache",
+			"!!**/.ruff_cache",
+			"!!**/__pycache__"
+		]
+	},
 	"html": {
 		"formatter": {
 			"enabled": true
