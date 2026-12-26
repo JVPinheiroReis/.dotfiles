@@ -29,16 +29,6 @@ require("default.hypr.toggles")
 -- o.window("qemu", { workspace = "5" })
 o.window(".*", { opacity = "1 1" })
 
-if hl.plugin and hl.plugin.hyprbars then
-  hl.config({
-    plugin = {
-      hyprbars = {
-        enabled = false,
-      },
-    },
-  })
-end
-
 o.window({ class = "org.gnome.Papers", title = "negative:^Document Viewer$", modal = false }, { tag = "-floating-window", tile = true })
 
 hl.on("window.title", function(window)
