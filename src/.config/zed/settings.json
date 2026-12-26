@@ -1,0 +1,199 @@
+{
+  "format_on_save": "on",
+  "project_panel": {
+    "dock": "left",
+  },
+  "agent_buffer_font_size": 12.0,
+  "ui_font_size": 16.0,
+  "base_keymap": "VSCode",
+  "icon_theme": "Zed (Default)",
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "One Dark",
+  },
+  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "languages": {
+    "Python": {
+      "language_servers": ["ty", "!basedpyright", "!pyrefly", "..."],
+    },
+    "JavaScript": {
+      "language_servers": ["biome", "!eslint", "!typescript-language-server", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+        "source.organizeImports.biome": true,
+      },
+    },
+    "Google Apps Script": {
+      "language_servers": ["biome", "!eslint", "!typescript-language-server", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+        "source.organizeImports.biome": true,
+      },
+    },
+    "JSX": {
+      "language_servers": ["biome", "!eslint", "!typescript-language-server", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+        "source.organizeImports.biome": true,
+      },
+    },
+    "TypeScript": {
+      "language_servers": ["biome", "!eslint", "!typescript-language-server", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+        "source.organizeImports.biome": true,
+      },
+    },
+    "TSX": {
+      "language_servers": ["biome", "!eslint", "!typescript-language-server", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+        "source.organizeImports.biome": true,
+      },
+    },
+    "Vue.js": {
+      "language_servers": ["biome", "!eslint", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+        "source.organizeImports.biome": true,
+      },
+    },
+    "Astro": {
+      "language_servers": ["biome", "!eslint", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+        "source.organizeImports.biome": true,
+      },
+    },
+    "Svelte": {
+      "language_servers": ["biome", "!eslint", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+        "source.organizeImports.biome": true,
+      },
+    },
+    "JSON": {
+      "language_servers": ["biome", "!eslint", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+      },
+    },
+    "JSONC": {
+      "language_servers": ["biome", "!eslint", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+      },
+    },
+    "CSS": {
+      "language_servers": ["biome", "!eslint", "!tailwindcss-intellisense-css", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+      },
+    },
+    "SCSS": {
+      "language_servers": ["biome", "!eslint", "!tailwindcss-intellisense-css", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+      },
+    },
+    "GraphQL": {
+      "language_servers": ["biome", "!eslint", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+      },
+    },
+    "HTML": {
+      "language_servers": ["biome", "!eslint", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+      },
+    },
+    "SVG": {
+      "language_servers": ["biome", "!eslint", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+      },
+    },
+    "Markdown": {
+      "language_servers": ["biome", "!eslint", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+      },
+    },
+    "YAML": {
+      "language_servers": ["biome", "!eslint", "..."],
+      "prettier": { "allowed": false },
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": {
+        "source.fixAll.biome": true,
+      },
+    },
+  },
+  "lsp": {
+    "yaml-language-server": {
+      "settings": {
+        "yaml": {
+          "disableSchemaDetection": ["**/template.yaml", "**/template.yml"],
+          "customTags": [
+            "!And sequence",
+            "!Base64",
+            "!Base64 mapping",
+            "!Cidr sequence",
+            "!Condition",
+            "!Equals sequence",
+            "!FindInMap sequence",
+            "!GetAtt",
+            "!GetAtt sequence",
+            "!GetAZs",
+            "!If sequence",
+            "!ImportValue",
+            "!ImportValue mapping",
+            "!Join sequence",
+            "!Not sequence",
+            "!Or sequence",
+            "!Ref",
+            "!Select sequence",
+            "!Split sequence",
+            "!Sub",
+            "!Sub sequence",
+            "!ToJsonString mapping",
+            "!ToJsonString sequence",
+          ],
+        },
+      },
+    },
+  },
+}
