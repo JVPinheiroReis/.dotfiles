@@ -1,21 +1,31 @@
 {
-	"$schema": "https://biomejs.dev/schemas/2.6.12/schema.json",
-	"files": {
-		"includes": [
-			"**",
-			"!!**/.venv",
-			"!!**/.aws-sam",
-			"!!**/node_modules",
-			"!!**/.git",
-			"!!**/.pytest_cache",
-			"!!**/.ruff_cache",
-			"!!**/__pycache__"
-		]
-	},
-	"html": {
-		"formatter": {
-			"enabled": true
-		},
-		"experimentalFullSupportEnabled": true
-	}
+    "$schema": "https://biomejs.dev/schemas/2.6.12/schema.json",
+    "formatter": {
+        "indentStyle": "space",
+        "indentWidth": 4,
+        "lineWidth": 100
+    },
+    "yaml": {
+        "formatter": {
+            "indentWidth": 2
+        }
+    },
+    "files": {
+        "includes": [
+            "**",
+            "!!**/.venv",
+            "!!**/.aws-sam",
+            "!!**/node_modules",
+            "!!**/.git",
+            "!!**/.pytest_cache",
+            "!!**/.ruff_cache",
+            "!!**/__pycache__"
+        ]
+    },
+    "html": {
+        "formatter": {
+            "enabled": true
+        },
+        "experimentalFullSupportEnabled": true
+    }
 }
