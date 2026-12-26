@@ -1,0 +1,17 @@
+[tools]
+aws = "latest"
+aws-sam-cli = "latest"
+biome = "latest"
+bun = "latest"
+java = "temurin"
+node = "latest"
+opencode = "latest"
+pnpm = "latest"
+python = "latest"
+ruff = "latest"
+rust = "latest"
+shfmt = "latest"
+ty = "latest"
+uv = "latest"
+
+[settings.upgrade]
