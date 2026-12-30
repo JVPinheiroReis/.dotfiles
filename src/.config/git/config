@@ -2,6 +2,7 @@
 [user]
     name = João Victor Pinheiro Reis
 	email = joaovictorpinheiro2007@gmail.com
+	signingkey = /home/jv/.ssh/id_ed25519_github
 
 [init]
     defaultBranch = master
@@ -71,3 +72,11 @@
 [push]
     autoSetupRemote = true
     default = current
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
+[tag]
+	gpgsign = true
+[gpg "ssh"]
+	allowedSignersFile = /home/jv/.ssh/allowed_signers
