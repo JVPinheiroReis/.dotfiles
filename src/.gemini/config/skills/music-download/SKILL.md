@@ -14,7 +14,9 @@ Download, rename, and organize music from YouTube links or playlists into `~/Mus
    - Deduplicate identical video IDs.
 2. **Download audio with `ycm`**:
    - Run downloads in a temporary/scratch directory (never directly inside `~/Music`).
-   - Invoke `ycm` (or `ycpm` for playlists) via an interactive bash subshell (`bash -ic 'ycm "<url>"'`) since they are aliases in `~/.bashrc` (`yt-dlp -o "%(title)s.%(ext)s" -f "ba/b" -x --audio-format m4a --cookies-from-browser chromium`).
+   - Invoke `ycm` (or `ycpm` for playlists) via an interactive bash subshell passing the URL as `$1` after `--` with stdin closed (`bash -ic 'ycm -- "$1"' _ "$url" </dev/null`), since they are aliases in `~/.bashrc` (`yt-dlp --embed-metadata -o "%(title)s.%(ext)s" -f "ba/b" -x --audio-format m4a --cookies-from-browser chrome+gnomekeyring`). This prevents shell splitting on `?`/`&` and prevents `bash -ic` from consuming lines in loops.
+   - For a `.txt` list of links, use `ycm-batch <links.txt>` (`~/.local/bin/ycm-batch`).
+   - **Hyprland / Chrome cookie note**: because `XDG_CURRENT_DESKTOP=Hyprland` is unrecognized by `yt-dlp`, it defaults to `BASICTEXT` and fails with `cannot decrypt v11 cookies: no key found` unless `+gnomekeyring` is passed explicitly and `secretstorage` is installed in the `python3` resolved by `#!/usr/bin/env python3` (on this machine, `mise` Python shadows `/usr/bin/python3`; switching/upgrading `mise` Python requires reinstalling `secretstorage`).
    - Use `xargs -P 4` for parallel downloads when handling multiple links.
 3. **Rename and organize into `~/Music`** (always using absolute paths under `~/Music`):
    - **Concert music (`~/Music/Concert/<Composer>/<Category>/`)**:

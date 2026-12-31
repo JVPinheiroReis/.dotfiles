@@ -1,4 +1,5 @@
 [tools]
+antigravity-cli = "latest"
 aws = "latest"
 aws-sam-cli = "latest"
 biome = "latest"
